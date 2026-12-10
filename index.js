@@ -10,8 +10,8 @@ const client = new MongoClient(uri);
 async function connectToMongoDB() {
   try {
     await client.connect();
-    //console.log("Connected to MongoDB!");
-    //console.log('check');
+    console.log("Connected to MongoDB!");
+    console.log('check');
     return client;
   } catch (err) {
     console.error(err);
