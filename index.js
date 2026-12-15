@@ -11,8 +11,8 @@ async function connectToMongoDB() {
   try {
     await client.connect();
     console.log("Connected to MongoDB!");
-    //console.log('check');
-    //console.log('check111');
+    console.log('check');
+    console.log('check111');
     return client;
   } catch (err) {
     console.error(err);
