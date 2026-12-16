@@ -3,10 +3,10 @@ dns.setServers(["8.8.8.8", "8.8.4.4"]);
 const express = require('express');
 const { MongoClient } = require('mongodb');
 require('dotenv').config();
-// const app = express();
-// const port = process.env.PORT || 8000;
-// const uri = process.env.MONGODB_URI;
-// const client = new MongoClient(uri);
+const app = express();
+const port = process.env.PORT || 8000;
+const uri = process.env.MONGODB_URI;
+const client = new MongoClient(uri);
 async function connectToMongoDB() {
   try {
     await client.connect();
